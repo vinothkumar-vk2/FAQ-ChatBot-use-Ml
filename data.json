@@ -1,0 +1,43 @@
+ [
+    {
+        "question": "What is AI?",
+        "answer": "AI (Artificial Intelligence) is the ability of computers to perform tasks that normally require human intelligence."
+    },
+    {
+        "question": "What is Machine Learning?",
+        "answer": "Machine Learning is a branch of AI where computers learn patterns from data without being explicitly programmed."
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a popular programming language used for web development, data science, AI, and automation."
+    },
+    {
+        "question": "What is HTML?",
+        "answer": "HTML (HyperText Markup Language) is used to create the structure of web pages."
+    },
+    {
+        "question": "What is CSS?",
+        "answer": "CSS (Cascading Style Sheets) is used to style and design HTML web pages."
+    },
+    {
+        "question": "What is JavaScript?",
+        "answer": "JavaScript is a programming language used to make web pages interactive."
+    },
+    {
+        "question": "What is SQL?",
+        "answer": "SQL (Structured Query Language) is used to store, retrieve, and manage data in databases."
+    },
+    {
+        "question": "What is Flask?",
+        "answer": "Flask is a lightweight Python web framework used to build web applications and APIs."
+    },
+    {
+        "question": "What is Streamlit?",
+        "answer": "Streamlit is a Python framework used to create data science and AI web applications quickly."
+    },
+    {
+        "question": "What is an API?",
+        "answer": "An API (Application Programming Interface) allows different software applications to communicate with each other."
+    }
+
+]
